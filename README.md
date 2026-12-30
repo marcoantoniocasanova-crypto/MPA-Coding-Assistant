@@ -29,17 +29,17 @@ This folder contains examples of the capabilities of the Code Synthesis Agent.
 - MyHouse: folder with the complete MyHouse example used in the paper.
   
   - A presentation explaining the example:
-    [`Examples-Code-Synthesis/MyHouse/Presentation.pdf`](Examples-Code-Analysis/MyHouse/Presentation.pdf)
+    [`Examples-Code-Synthesis/MyHouse/Presentation.pdf`](Examples-Code-Synthesis/MyHouse/Presentation.pdf)
  
   - The task description (after optimization by Claude Code):
-     [`Examples-Code-Synthesis/MyHouse/TASK.md`](Examples-Code-Analysis/MyHouse/TASK.md)
+     [`Examples-Code-Synthesis/MyHouse/TASK.md`](Examples-Code-Synthesis/MyHouse/TASK.md)
      
   - The Claude Code execution log:
-    [`Examples-Code-Synthesis/MyHouse/Claude-Code-Execution.pdf`](Examples-Code-Analysis/MyHouse/Claude-Code-Execution.pdf)
+    [`Examples-Code-Synthesis/MyHouse/Claude-Code-Execution.pdf`](Examples-Code-Synthesis/MyHouse/Claude-Code-Execution.pdf)
  
   - The description of the code folder:
-    [`Examples-Code-Synthesis/MyHouse/README.md`](Examples-Code-Analysis/MyHouse/README.md)
+    [`Examples-Code-Synthesis/MyHouse/README.md`](Examples-Code-Synthesis/MyHouse/README.md)
  
   - The complete code folder:
-     [`Examples-Code-Synthesis/MyHouse/MPA-Application.zip`](Examples-Code-Analysis/MyHouse/MPA-Application.zip)  
+     [`Examples-Code-Synthesis/MyHouse/MPA-Application.zip`](Examples-Code-Synthesis/MyHouse/MPA-Application.zip)  
 
