@@ -15,12 +15,15 @@ Analysis Agent and that assess the performance of the Code Synthesis Agent.
 
 ### Paper
 The paper is available at 
+
 [`MPA-coding-assistant.pdf`](MPA-coding-assistant.pdf)
 
 ### Examples of the Code Analysis Agent
-This folder contains examples of the capabilities of the Code Analysis Agent and a presentation explaining the examples:
+This folder contains examples of the capabilities of the Code Analysis Agent and a presentation explaining the examples, available at:
+
 [`Examples-Code-Analysis/Code-Analysis.pdf`](Examples-Code-Analysis/Code-Analysis.pdf)
 
 ### Examples of the Code Synthesis Agent
-This folder contains examples of the capabilities of the Code Synthesis Agent and a presentation explaining the examples:
-[`Examples-Code-Synthesis/Code-Synthesis.pdf`](Examples-Code- Synthesis/Code-Synthesis.pdf)
+This folder contains examples of the capabilities of the Code Synthesis Agent and a presentation explaining the examples, available at:
+
+[`Examples-Code-Synthesis/Code-Synthesis.pdf`](Examples-Code-Synthesis/Code-Synthesis.pdf)
