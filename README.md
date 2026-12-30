@@ -19,7 +19,12 @@ The paper is available at
 [`MPA-coding-assistant.pdf`](MPA-coding-assistant.pdf)
 
 ### Examples of the Code Analysis Agent
-This folder contains examples of the capabilities of the Code Analysis Agent.
+This folder contains examples of the capabilities of the Code Analysis Agent and a presentation explaining the examples, available at:
+
+[`Examples-Code-Synthesis/Code-Synthesis.pdf`](Examples-Code-Analysis/Code-Analysis.pdf)
+
+### Examples of the Code Synthesis Agent
+This folder contains examples of the capabilities of the Code Synthesis Agent.
 
 - MyHouse: folder with the complete MyHouse example used in the paper.
   
@@ -38,7 +43,3 @@ This folder contains examples of the capabilities of the Code Analysis Agent.
   - The complete code folder:
      [`Examples-Code-Analysis/MyHouse/MPA-Application.zip`](Examples-Code-Analysis/MyHouse/MPA-Application.zip)  
 
-### Examples of the Code Synthesis Agent
-This folder contains examples of the capabilities of the Code Synthesis Agent and a presentation explaining the examples, available at:
-
-[`Examples-Code-Synthesis/Code-Synthesis.pdf`](Examples-Code-Synthesis/Code-Synthesis.pdf)
