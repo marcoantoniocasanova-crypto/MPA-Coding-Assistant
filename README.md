@@ -25,12 +25,18 @@ This folder contains examples of the capabilities of the Code Analysis Agent.
   
   - A presentation explaining the example:
     [`Examples-Code-Analysis/MyHouse/Presentation.pdf`](Examples-Code-Analysis/MyHouse/Presentation.pdf)
-
-  - The complete description of the code folder:
-    [`Examples-Code-Analysis/MyHouse/MPA-Application/README.md`](Examples-Code-Analysis/MyHouse/MPA-Application/README.md)
  
   - The task description (after optimization by Claude Code):
-     [`Examples-Code-Analysis/MyHouse/MPA-Application/TASK.md`](Examples-Code-Analysis/MyHouse/MPA-Application/TASK.md)    
+     [`Examples-Code-Analysis/MyHouse/TASK.md`](Examples-Code-Analysis/MyHouse/TASK.md)
+     
+  - The Claude Code execution log:
+    [`Examples-Code-Analysis/MyHouse/Claude-Code-Execution.pdf`](Examples-Code-Analysis/MyHouse/Claude-Code-Execution.pdf)
+ 
+  - The description of the code folder:
+    [`Examples-Code-Analysis/MyHouse/README.md`](Examples-Code-Analysis/MyHouse/README.md)
+ 
+  - The complete code folder:
+     [`Examples-Code-Analysis/MyHouse/MPA-Application.zip`](Examples-Code-Analysis/MyHouse/MPA-Application.zip)  
 
 ### Examples of the Code Synthesis Agent
 This folder contains examples of the capabilities of the Code Synthesis Agent and a presentation explaining the examples, available at:
