@@ -14,7 +14,7 @@ Analysis Agent and that assess the performance of the Code Synthesis Agent.
 ## Repository Structure
 
 ### Paper
-The paper is available at 
+The paper is available at: 
 
 [`MPA-coding-assistant.pdf`](MPA-coding-assistant.pdf)
 
