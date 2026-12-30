@@ -2,7 +2,7 @@
 
 ## Introduction
 
-This repository contains examples of the Code Analysis and the Code Synthesis agents that complement the paper submitted for publication: 
+This repository contains examples of the Code Analysis and the Code Synthesis agents that complement the paper: 
 
 **" On the Design of the MPA Coding Assistant for Developing Control and Automation Applications for Industrial Processes"**
 
