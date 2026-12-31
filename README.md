@@ -31,7 +31,7 @@ This folder contains examples of the capabilities of the Code Synthesis Agent.
   - A presentation explaining the example:
     [`Examples-Code-Synthesis/MyHouse/Presentation.pdf`](Examples-Code-Synthesis/MyHouse/Presentation.pdf)
  
-  - The task description (after optimization by Claude Code):
+  - The task description (after optimized by Claude Code):
      [`Examples-Code-Synthesis/MyHouse/TASK.md`](Examples-Code-Synthesis/MyHouse/TASK.md)
      
   - The Claude Code execution log:
